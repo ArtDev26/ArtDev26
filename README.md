@@ -7,6 +7,7 @@ Analista de Información y Procesos con experiencia en implementación de Softwa
 - Flutter
 - ERP Hispatec
 - Kotlin
+- Full Stack Web (Html,Css,JavaScript)
 
 ### 🚀 Enfoque
 Transformación digital, análisis de datos y optimización de procesos.
